@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\models\\appointmentinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\models\\appointmentinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\addappointmentwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\addappointmentwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\models\\groupmeetingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\models\\groupmeetingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\models\\appointmentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\models\\appointmentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\addappointmentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\addappointmentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|c:\\users\\jude\\source\\repos\\ooad\\calendarappointmentapp\\calendarappointmentapp\\calendarappointmentapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD5321BF-FCC0-ACDF-06EA-0ED8EEDC2FC7}|CalendarAppointmentApp\\CalendarAppointmentApp.csproj|solutionrelative:calendarappointmentapp\\calendarappointmentapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "CalendarAppointmentApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:48:26.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddAppointmentWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\AddAppointmentWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\AddAppointmentWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\AddAppointmentWindow.xaml.cs",
+              "RelativeToolTip": "CalendarAppointmentApp\\AddAppointmentWindow.xaml.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:45:31.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GroupMeetingItem.cs",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\Models\\GroupMeetingItem.cs",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\Models\\GroupMeetingItem.cs",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\Models\\GroupMeetingItem.cs",
+              "RelativeToolTip": "CalendarAppointmentApp\\Models\\GroupMeetingItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:37:39.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentItem.cs",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\Models\\AppointmentItem.cs",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\Models\\AppointmentItem.cs",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\Models\\AppointmentItem.cs",
+              "RelativeToolTip": "CalendarAppointmentApp\\Models\\AppointmentItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:37:23.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppointmentInput.cs",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\Models\\AppointmentInput.cs",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\Models\\AppointmentInput.cs",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\Models\\AppointmentInput.cs",
+              "RelativeToolTip": "CalendarAppointmentApp\\Models\\AppointmentInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:37:12.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CalendarAppointmentApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAuwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:33:47.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddAppointmentWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\AddAppointmentWindow.xaml",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\AddAppointmentWindow.xaml",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\AddAppointmentWindow.xaml",
+              "RelativeToolTip": "CalendarAppointmentApp\\AddAppointmentWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-30T15:36:15.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\MainWindow.xaml",
+              "RelativeToolTip": "CalendarAppointmentApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-30T15:33:47.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CalendarAppointmentApp.csproj",
+              "DocumentMoniker": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\CalendarAppointmentApp.csproj",
+              "RelativeDocumentMoniker": "CalendarAppointmentApp\\CalendarAppointmentApp.csproj",
+              "ToolTip": "C:\\Users\\JUDE\\source\\repos\\OOAD\\CalendarAppointmentApp\\CalendarAppointmentApp\\CalendarAppointmentApp.csproj",
+              "RelativeToolTip": "CalendarAppointmentApp\\CalendarAppointmentApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T15:35:25.923Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

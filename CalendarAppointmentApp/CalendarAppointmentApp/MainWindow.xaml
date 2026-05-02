@@ -1,0 +1,146 @@
+﻿<Window x:Class="CalendarAppointmentApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Calendar Appointment App"
+        Height="620"
+        Width="980"
+        WindowStartupLocation="CenterScreen"
+        Background="#F4F6F8">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0"
+                Background="White"
+                CornerRadius="12"
+                Padding="20"
+                BorderBrush="#DDDDDD"
+                BorderThickness="1">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="220"/>
+                    <ColumnDefinition Width="160"/>
+                    <ColumnDefinition Width="190"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Calendar Appointment"
+                               FontSize="26"
+                               FontWeight="Bold"
+                               Foreground="#222"/>
+
+                    <TextBlock Text="Quản lý danh sách cuộc hẹn và thêm lịch hẹn mới"
+                               FontSize="14"
+                               Foreground="#666"
+                               Margin="0,6,0,0"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Margin="10,0">
+                    <TextBlock Text="Ngày đang chọn"
+                               FontWeight="SemiBold"
+                               Margin="0,0,0,6"/>
+                    <DatePicker x:Name="ActiveDatePicker"
+                                Height="34"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2" Margin="10,0">
+                    <TextBlock Text="Giờ đang chọn"
+                               FontWeight="SemiBold"
+                               Margin="0,0,0,6"/>
+                    <ComboBox x:Name="ActiveTimeComboBox"
+                              Height="34"/>
+                </StackPanel>
+
+                <Button Grid.Column="3"
+                        Content="Add Appointment"
+                        Height="42"
+                        Margin="10,22,0,0"
+                        FontWeight="Bold"
+                        Click="AddAppointment_Click"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0"
+                    Background="White"
+                    CornerRadius="12"
+                    Padding="16"
+                    BorderBrush="#DDDDDD"
+                    BorderThickness="1">
+
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top"
+                               Text="Danh sách cuộc hẹn của người dùng"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Margin="0,0,0,12"/>
+
+                    <DataGrid x:Name="AppointmentGrid"
+                              AutoGenerateColumns="False"
+                              IsReadOnly="True"
+                              CanUserAddRows="False"
+                              HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal">
+
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Tên cuộc hẹn"
+                                                Binding="{Binding Name}"
+                                                Width="*"/>
+
+                            <DataGridTextColumn Header="Địa điểm"
+                                                Binding="{Binding Location}"
+                                                Width="*"/>
+
+                            <DataGridTextColumn Header="Bắt đầu"
+                                                Binding="{Binding StartText}"
+                                                Width="140"/>
+
+                            <DataGridTextColumn Header="Kết thúc"
+                                                Binding="{Binding EndText}"
+                                                Width="140"/>
+
+                            <DataGridTextColumn Header="Reminder"
+                                                Binding="{Binding ReminderText}"
+                                                Width="120"/>
+
+                            <DataGridTextColumn Header="Trạng thái"
+                                                Binding="{Binding Status}"
+                                                Width="160"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </Border>
+
+            <Border Grid.Column="2"
+                    Background="White"
+                    CornerRadius="12"
+                    Padding="16"
+                    BorderBrush="#DDDDDD"
+                    BorderThickness="1">
+
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top"
+                               Text="Group Meetings có sẵn"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Margin="0,0,0,12"/>
+
+                    <ListBox x:Name="GroupMeetingList"
+                             FontSize="13"/>
+                </DockPanel>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
